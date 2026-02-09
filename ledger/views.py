@@ -30,7 +30,7 @@ def recipe_list(request):
                       "quantity": "1 packet"
                   }
               ],
-              "link": "ledger/recipe/1/"
+              "link": "/ledger/recipe/1/"
           },
           {
               "name": "Recipe 2",
@@ -64,7 +64,7 @@ def recipe_list(request):
                       "quantity": "1 kilo"
                   }
               ],
-              "link": "ledger/recipe/2/"
+              "link": "/ledger/recipe/2/"
           }
       ]
   }
@@ -98,7 +98,7 @@ def recipe_1(request):
               "quantity": "1 packet"
           }
       ],
-      "link": "ledger/recipe/1/"
+      "link": "/ledger/recipe/1/"
   }
   return render(request, "recipe_1.html", ctx)
 
@@ -138,7 +138,7 @@ def recipe_2(request):
               "quantity": "1 kilo"
           }
       ],
-      "link": "ledger/recipe/2/"
+      "link": "/ledger/recipe/2/"
   }
   return render(request, "recipe_2.html", ctx)
 
