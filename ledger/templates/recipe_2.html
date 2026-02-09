@@ -1,0 +1,10 @@
+{% extends 'base.html' %}
+{% load static %}
+{% block title %}Recipe Book{% endblock %}
+{% block content %}
+   <ul>
+       {% for ingredient in ingredients %}
+           <li>{{ ingredient.name }}</li>
+       {% endfor %}
+   </ul>
+{% endblock %}
