@@ -67,9 +67,6 @@ def recipe_list(request):
   }
   return render(request, "recipe_list.html", ctx)
 
-
-
-
 def recipe_1(request):
   ctx = {
       "name": "Recipe 1",
@@ -98,9 +95,6 @@ def recipe_1(request):
       "link": "/ledger/recipe/1/"
   }
   return render(request, "recipe_1.html", ctx)
-
-
-
 
 def recipe_2(request):
   ctx = {
@@ -138,5 +132,3 @@ def recipe_2(request):
       "link": "/ledger/recipe/2/"
   }
   return render(request, "recipe_2.html", ctx)
-
-
