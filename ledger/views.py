@@ -1,8 +1,5 @@
 from django.shortcuts import render
 
-
-
-
 def recipe_list(request):
   ctx = {
      "recipes": [
