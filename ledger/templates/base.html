@@ -1,14 +1,22 @@
 <html lang="en">
-<head>
-   <link rel="stylesheet" href="style.css">
-   <title>{% block title %}Recipe Book{% endblock %}</title>
-   {% block styles %}{% endblock %}
-</head>
-<body>
-   <div id="content">
-        <h1>Recipe Book</h1>
-       {% block content %}{% endblock %}
-   </div>
-   {% block scripts %}{% endblock %}
-</body>
-</html>
+   <head>
+      <link rel="stylesheet" href="style.css">
+      <title>{% block title %}Recipe Book{% endblock %}</title>
+      {% block styles %}{% endblock %}
+   </head>
+   <body>
+      {% if request.user.is_authenticated %}
+            <form method="POST" action="{% url 'logout' %}">
+                  {% csrf_token %}
+                  {{ form.as_p }}
+                  <button type="submit">Logout</button>
+            </form>
+      {% else %}
+            <a href="{% url 'login' %}">Login</a>
+      {% endif %}
+         <h1>Recipe Book</h1>
+         {% block content %}{% endblock %}
+      </div>
+      {% block scripts %}{% endblock %}
+   </body>
+   </html>
