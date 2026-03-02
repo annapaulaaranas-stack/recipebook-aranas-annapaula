@@ -8,6 +8,9 @@ class Profile(models.Model):
     name = models.CharField(max_length=50)
     bio = models.TextField(max_length=255)
 
+    def __str__(self):
+        return f"{self.name}"
+
 
 class Ingredient(models.Model):
     name = models.CharField(max_length=100)
