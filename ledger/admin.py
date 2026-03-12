@@ -1,5 +1,5 @@
 from django.contrib import admin
-from .models import Recipe, RecipeIngredient, Profile
+from .models import Recipe, RecipeIngredient, Profile, RecipeImage
 from django.contrib.auth.admin import UserAdmin as BaseUserAdmin
 from django.contrib.auth.models import User
 
@@ -20,6 +20,10 @@ class RecipeIngredientInline(admin.TabularInline):
 class RecipeAdmin(admin.ModelAdmin):
     model = Recipe
     inlines = [RecipeIngredientInline]
+
+
+class RecipeImageInline(admin.TabularInline):
+    model = RecipeImage
 
 
 admin.site.register(Recipe, RecipeAdmin)
