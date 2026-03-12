@@ -14,4 +14,7 @@
     {% for image in recipe.image.all %}
         <img src="{{ image.image.url }}" alt = "{{ image.description }}">
     {% endfor %}
+    <h3>
+        <a href="{% url 'ledger:recipe_add_image' pk=recipe.pk %}">Add Images</a>
+    </h3>
 {% endblock %}
