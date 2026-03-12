@@ -11,4 +11,7 @@
             <li>{{ ingredient.ingredient.name }} - {{ ingredient.quantity }}</li>
         {% endfor %}
     </ul>
+    {% for image in recipe.image.all %}
+        <img src="{{ image.image.url }}" alt = "{{ image.description }}">
+    {% endfor %}
 {% endblock %}
